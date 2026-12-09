@@ -1,0 +1,6 @@
+hour = 7
+
+good_condition = 6 <= hour < 12  # цепочки операторов всегда соединяются через AND
+
+if good_condition:
+    print("Утро!")
