@@ -1,0 +1,9 @@
+s = 5
+a = 1
+
+if a > 0:
+   s += a  # s = s + a
+else:
+   s -= a  # s = s - a
+
+print(s)

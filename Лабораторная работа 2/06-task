@@ -1,0 +1,5 @@
+#Входят ли в список [5, 6, 7, 8, 9] числа 4 и 8?
+
+numbers = [5, 6, 7, 8, 9]
+print(4 in numbers)
+print(8 in numbers)
